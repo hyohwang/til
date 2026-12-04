@@ -25,7 +25,7 @@ def main():
         if not files:
             continue
         total += len(files)
-        lines.append(f"\n### {d.name}（{len(files)}）\n")
+        lines.append(f"\n### {d.name} ({len(files)})\n")
         lines += [f"- [{title_of(f)}]({f.relative_to(ROOT).as_posix()})" for f in files]
     body = f"{START}\nNotes: {total}\n" + "\n".join(lines) + f"\n{END}"
 
