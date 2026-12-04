@@ -1,14 +1,14 @@
-# TIL（Today I Learned）
+# TIL (Today I Learned)
 
-学んだことの要点を、短く1つずつ残す。技術・資格・語学。
+Short notes on what I learn, one at a time: technology, certifications, languages.
 
-- 1つのファイルに1つの学び。分野ごとのフォルダに入れる
-- 新しく作る：`python tools/new.py <分野> <題>`
-- 下の目次は、commit のたびに自動で作り直す（`tools/build_index.py`）
+학습한 내용의 요점을 하나씩 짧게 남깁니다. 기술, 자격, 언어.
 
-## 目次
+学んだことの要点を、短く1つずつ残します。技術・資格・語学。
+
+## Index
 <!-- index:start -->
-件数：7
+Notes: 7
 
 ### ai（1）
 
@@ -22,7 +22,7 @@
 ### git（2）
 
 - [Share Git settings across PCs with dotfiles](git/dotfiles-across-pcs.md)
-- [Git・GitHub の基本](git/github-basics.md)
+- [Git and GitHub basics](git/github-basics.md)
 
 ### powershell（1）
 

@@ -10,6 +10,14 @@
   4. **Data** — documents and business data the AI reads (search indexes, data catalogs)
 - **Governance** (access rights, logs, rules) is not one layer. It applies across all layers.
 
+## 요점 (한국어)
+- AI 시스템은 계층으로 나누어 설명할 수 있다
+  1. **애플리케이션** — 사용자가 다루는 화면(채팅, 업무 화면)
+  2. **에이전트** — 단계를 계획하고 도구, API, 다른 시스템을 호출한다
+  3. **AI 모델** — 응답을 생성하는 모델(주로 LLM, 대규모 언어 모델)
+  4. **데이터** — AI가 읽는 문서와 업무 데이터(검색 색인, 데이터 카탈로그)
+- **거버넌스**(접근 권한, 로그, 규칙)는 한 계층이 아니라 모든 계층에 걸친다
+
 ## 要点（日本語）
 - AI のシステムは、層に分けて説明できる
   1. **アプリ**：使う人が触る画面（チャット、業務の画面）

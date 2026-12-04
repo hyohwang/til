@@ -7,6 +7,11 @@
 - If slow work (sound playback, network, file I/O) runs on that thread, the window freezes and buttons like "Close" stop working.
 - Run slow work in another thread or process.
 
+## 요점 (한국어)
+- 창(WinForms·WPF)은 하나의 **UI 스레드**로 동작한다
+- 그 스레드에서 시간이 걸리는 작업(소리 재생, 통신, 파일)을 하면 끝날 때까지 창이 멈추고 "닫기"도 듣지 않는다
+- 시간이 걸리는 작업은 다른 스레드나 다른 프로세스에서 실행한다
+
 ## 要点（日本語）
 - 画面（WinForms・WPF）は、1本の **UI スレッド** で動いている
 - そのスレッドで時間のかかる処理（音の再生・通信・ファイル）をすると、処理が終わるまで画面が固まり、「閉じる」も効かなくなる

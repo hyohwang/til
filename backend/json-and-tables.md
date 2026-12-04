@@ -7,6 +7,11 @@
 - Several rows = a JSON array `[ ]`
 - Data you would split into another table (child rows) can be **nested** inside the object
 
+## 요점 (한국어)
+- 테이블의 한 행 = JSON 객체 하나 `{ }` (열 이름이 키, 값이 값)
+- 여러 행 = `[ ]` 안에 `{ }`를 나열
+- 데이터베이스에서는 다른 테이블로 나누던 데이터(명세 등)를 JSON에서는 안에 중첩할 수 있다
+
 ## 要点（日本語）
 - 表の1行 ＝ JSON の1つ `{ }`（列の名前がキー、値が値）
 - 何行か ＝ `[ ]` の中に `{ }` を並べる

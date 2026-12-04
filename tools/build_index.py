@@ -27,7 +27,7 @@ def main():
         total += len(files)
         lines.append(f"\n### {d.name}（{len(files)}）\n")
         lines += [f"- [{title_of(f)}]({f.relative_to(ROOT).as_posix()})" for f in files]
-    body = f"{START}\n件数：{total}\n" + "\n".join(lines) + f"\n{END}"
+    body = f"{START}\nNotes: {total}\n" + "\n".join(lines) + f"\n{END}"
 
     readme = ROOT / "README.md"
     text = readme.read_text(encoding="utf-8")
